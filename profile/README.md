@@ -181,6 +181,8 @@ Founder, [OpenAGI Stack](https://go.openagistack.com/) • [Personal Site](https
 <br />
 
 [![OpenAGI Stack](assets/banner-1.png)](https://go.openagistack.com)
+[![OpenAGI Stack](assets/banner-2.png)](https://go.openagistack.com)
+[![OpenAGI Stack](assets/banner-3.png)](https://go.openagistack.com)
 
 <sub>© 2026 The IoT World · Enterprise Physical AI Platform Engineering. All rights reserved.</sub>
 
