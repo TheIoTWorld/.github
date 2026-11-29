@@ -180,6 +180,7 @@ Founder, [OpenAGI Stack](https://go.openagistack.com/) • [Personal Site](https
 
 <br />
 
+</div>
 ---
 
 ## 🛠️ Modern Engineering: How We Do It
